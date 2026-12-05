@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | Vikri Febriansyah</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans">
+
+  <!-- NAVBAR -->
+  <header class="fixed w-full top-0 z-50 bg-slate-900/90 backdrop-blur border-b border-slate-800">
+    <nav class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="#home" class="text-xl font-bold text-cyan-400">Vikri Febriansyah</a>
+
+      <ul class="hidden md:flex space-x-6 text-sm font-medium">
+        <li><a href="#home" class="hover:text-cyan-400 transition">Home</a></li>
+        <li><a href="#about" class="hover:text-cyan-400 transition">About Me</a></li>
+        <li><a href="#skills" class="hover:text-cyan-400 transition">Skills</a></li>
+        <li><a href="#projects" class="hover:text-cyan-400 transition">Projects</a></li>
+        <li><a href="#contact" class="hover:text-cyan-400 transition">Contact</a></li>
+      </ul>
+
+      <button id="menu-btn" class="md:hidden text-slate-200 focus:outline-none text-2xl" aria-label="Buka menu" aria-expanded="false">☰</button>
+    </nav>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-800 px-4 py-3 space-y-2">
+      <a href="#home" class="block py-1 hover:text-cyan-400">Home</a>
+      <a href="#about" class="block py-1 hover:text-cyan-400">About Me</a>
+      <a href="#skills" class="block py-1 hover:text-cyan-400">Skills</a>
+      <a href="#projects" class="block py-1 hover:text-cyan-400">Projects</a>
+      <a href="#contact" class="block py-1 hover:text-cyan-400">Contact</a>
+    </div>
+  </header>
+
+  <!-- HOME -->
+  <section id="home" class="min-h-screen flex items-center pt-20 px-4 max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-8 items-center w-full">
+      <div>
+        <p class="text-cyan-400 font-semibold mb-2">Halo, Selamat Datang 👋</p>
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Saya <span class="text-cyan-400">Vikri Febriansyah</span></h1>
+        <p class="text-slate-400 mb-6 leading-relaxed">
+          Mahasiswa Sistem Informasi yang antusias dalam pengembangan Web, Desain UI/UX, dan Sistem Basis Data.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#projects" class="bg-cyan-500 hover:bg-cyan-600 text-slate-900 font-semibold px-6 py-3 rounded-lg transition">Lihat Proyek</a>
+          <a href="#contact" class="border border-cyan-400 text-cyan-400 hover:bg-cyan-400/10 font-semibold px-6 py-3 rounded-lg transition">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <!-- Google Drive: file harus disetel "Siapa saja yang memiliki link - Viewer" -->
+        <img src="img/Profil.PNG"
+          alt="Foto Profil Vikri Febriansyah"
+          class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-4 border-cyan-400 shadow-lg bg-slate-800" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about" class="py-20 px-4 bg-slate-800/50">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6 text-cyan-400">About Me</h2>
+      <p class="text-slate-300 leading-relaxed mb-6">
+        Saya adalah mahasiswa Program Studi Sistem Informasi dengan ketertarikan tinggi pada pembuatan aplikasi web modern yang responsif dan fungsional. Saya terbiasa mengelola proyek mulai dari perancangan alur sistem hingga implementasi antarmuka pengguna.
+      </p>
+      <div class="grid sm:grid-cols-3 gap-4 text-left bg-slate-800 p-6 rounded-xl border border-slate-700">
+        <div><span class="text-slate-400 text-sm">Nama:</span><p class="font-semibold">Vikri Febriansyah</p></div>
+        <div><span class="text-slate-400 text-sm">NIM / Kelas:</span><p class="font-semibold">241091700496 / 05SISE004</p></div>
+        <div><span class="text-slate-400 text-sm">Domisili:</span><p class="font-semibold">Serang, Banten</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="py-20 px-4 max-w-6xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-12 text-cyan-400">Skills</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      <div class="bg-slate-800 p-6 rounded-xl text-center border border-slate-700 hover:border-cyan-400 transition">
+        <h3 class="font-bold text-lg mb-2">HTML5 &amp; CSS3</h3>
+        <p class="text-sm text-slate-400">Struktur Semantik &amp; Layouting</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl text-center border border-slate-700 hover:border-cyan-400 transition">
+        <h3 class="font-bold text-lg mb-2">JavaScript</h3>
+        <p class="text-sm text-slate-400">DOM Manipulation &amp; Interaktivitas</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl text-center border border-slate-700 hover:border-cyan-400 transition">
+        <h3 class="font-bold text-lg mb-2">Tailwind CSS</h3>
+        <p class="text-sm text-slate-400">Responsive UI Framework</p>
+      </div>
+      <div class="bg-slate-800 p-6 rounded-xl text-center border border-slate-700 hover:border-cyan-400 transition">
+        <h3 class="font-bold text-lg mb-2">PHP &amp; MySQL</h3>
+        <p class="text-sm text-slate-400">Backend &amp; Manajemen Database</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20 px-4 bg-slate-800/50">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-12 text-cyan-400">Portfolio &amp; Projects</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+
+        <!-- Ganti ID_FILE_PROYEK_1 sampai 5 dengan ID gambar Drive masing-masing -->
+        <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 flex flex-col">
+          <img src="img/Kasir.WEBP" alt="Aplikasi Kasir POS Kedai" class="w-full h-44 object-cover bg-slate-700" loading="lazy"/>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><h3 class="font-bold text-xl mb-2">1. Aplikasi Kasir (POS) Kedai</h3><p class="text-slate-400 text-sm mb-4">Sistem kasir berbasis web dengan manajemen stok kadaluarsa (FEFO).</p></div>
+            <span class="text-xs text-cyan-400 font-semibold">HTML • Tailwind • PHP</span>
+          </div>
+        </div>
+
+        <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 flex flex-col">
+          <img src="img/Inputdata.JPG" alt="Sistem Input Data Barang" class="w-full h-44 object-cover bg-slate-700" loading="lazy"/>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><h3 class="font-bold text-xl mb-2">2. Sistem Input Data Barang</h3><p class="text-slate-400 text-sm mb-4">Aplikasi desktop untuk pencatatan keluar-masuk stok gudang.</p></div>
+            <span class="text-xs text-cyan-400 font-semibold">C# • MySQL</span>
+          </div>
+        </div>
+
+        <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 flex flex-col">
+          <img src="img/Jaringan.JPG" alt="Simulasi Jaringan Kampus" class="w-full h-44 object-cover bg-slate-700" loading="lazy"/>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><h3 class="font-bold text-xl mb-2">3. Simulasi Jaringan Kampus</h3><p class="text-slate-400 text-sm mb-4">Perancangan topologi multi-router, subnetting, dan mail server.</p></div>
+            <span class="text-xs text-cyan-400 font-semibold">Cisco Packet Tracer</span>
+          </div>
+        </div>
+
+        <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 flex flex-col">
+          <img src="img/Umkm.WEBP" alt="Website Profil UMKM Kuliner" class="w-full h-44 object-cover bg-slate-700" loading="lazy"/>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><h3 class="font-bold text-xl mb-2">4. Website Profil UMKM Kuliner</h3><p class="text-slate-400 text-sm mb-4">Landing page promosi menu makanan dan lokasi cabang.</p></div>
+            <span class="text-xs text-cyan-400 font-semibold">HTML • CSS • JavaScript</span>
+          </div>
+        </div>
+
+        <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 flex flex-col">
+          <img src="img/Kalkulator.PNG" 
+          alt="Kalkulator Interaktif Web" 
+          class="w-full h-44 object-cover bg-slate-700" loading="lazy"/>
+          <div class="p-6 flex-1 flex flex-col justify-between">
+            <div><h3 class="font-bold text-xl mb-2">5. Kalkulator Interaktif Web</h3><p class="text-slate-400 text-sm mb-4">Aplikasi kalkulator responsif menggunakan logika seleksi JavaScript.</p></div>
+            <span class="text-xs text-cyan-400 font-semibold">HTML • Tailwind • JS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 px-4 max-w-3xl mx-auto">
+    <h2 class="text-3xl font-bold text-center mb-8 text-cyan-400">Contact Me</h2>
+    <form id="contact-form" class="bg-slate-800 p-8 rounded-xl border border-slate-700 space-y-4">
+      <div>
+        <label for="contact-name" class="block text-sm mb-1">Nama</label>
+        <input id="contact-name" type="text" required placeholder="Masukkan nama Anda" class="w-full px-4 py-2 rounded-lg bg-slate-900 border border-slate-700 focus:border-cyan-400 outline-none" />
+      </div>
+      <div>
+        <label for="contact-email" class="block text-sm mb-1">Email</label>
+        <input id="contact-email" type="email" required placeholder="nama@email.com" class="w-full px-4 py-2 rounded-lg bg-slate-900 border border-slate-700 focus:border-cyan-400 outline-none" />
+      </div>
+      <div>
+        <label for="contact-message" class="block text-sm mb-1">Pesan</label>
+        <textarea id="contact-message" rows="4" required placeholder="Tulis pesan Anda..." class="w-full px-4 py-2 rounded-lg bg-slate-900 border border-slate-700 focus:border-cyan-400 outline-none"></textarea>
+      </div>
+      <button type="submit" class="w-full bg-cyan-500 hover:bg-cyan-600 text-slate-900 font-bold py-3 rounded-lg transition">Kirim Pesan</button>
+      <p id="form-notice" class="text-sm text-slate-400" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 py-6 text-center text-slate-400 text-sm border-t border-slate-800">
+    <p>&copy; 2026 Vikri Febriansyah. Dibuat untuk Tugas Pemrograman Web 1.</p>
+  </footer>
+
+  <script>
+    // Menu mobile
+    const menuButton = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    menuButton.addEventListener("click", () => {
+      const isHidden = mobileMenu.classList.toggle("hidden");
+      menuButton.setAttribute("aria-expanded", String(!isHidden));
+    });
+
+    // Tutup menu setelah salah satu tautan dipilih
+    mobileMenu.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // Form contoh: belum terhubung ke backend/email
+    document.getElementById("contact-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      document.getElementById("form-notice").textContent =
+        "Form ini masih berupa tampilan frontend dan belum mengirim pesan ke email.";
+    });
+  </script>
+</body>
+</html>
